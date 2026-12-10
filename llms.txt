@@ -1,0 +1,41 @@
+# Doko Stube: Doppelkopf Cards
+
+> Play Doppelkopf offline against fair computer players. No coins, no timers.
+
+## Get the app
+
+- [Doko Stube: Doppelkopf Cards on Google Play](https://play.google.com/store/apps/details?id=com.techbizzy.dokostube): coming soon
+- Developer: Techbizzy, a solo indie studio (support@techbizzy.com). About: https://dokostube-site.vercel.app/about
+
+## Main pages
+
+- [Home](https://dokostube-site.vercel.app/): Play Doppelkopf offline against fair computer players. No coins, no timers.
+- [Doppelkopf Regeln: Doko lernen – Trumpf, Ansagen, Hochzeit, Solo](https://dokostube-site.vercel.app/doppelkopf-regeln): Doppelkopf Regeln einfach erklärt: Karten, Trumpfreihenfolge, Re und Kontra, Ansagen, Hochzeit, Armut, Soli, Sonderpunkte wie Fuchs und Karlchen, Abrechnung.
+- [Doppelkopf Rules in English: How to Play Doppelkopf](https://dokostube-site.vercel.app/doppelkopf-rules): How to play Doppelkopf, the German 4-player card game: the 48-card deck, trump order, Re and Kontra teams, announcements, wedding, solos, extra points and scoring.
+
+## More from Techbizzy
+
+- [Parcel Post: Block Jam Puzzle](https://parcelpost-site.vercel.app/): Color block slide puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.parcelpost)
+- [Sprinkle Garden: Pixel Puzzle](https://sprinklegarden-site.vercel.app/): Pixel art color puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.sprinklegarden)
+- [Tile Getaway: Triple Tile Game](https://tilegetaway-site.vercel.app/): Triple tile match puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.tilegetaway)
+- [Kindred Words: Word Solitaire](https://kindredwords-site.vercel.app/): Word association solitaire, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.kindredwords)
+- [Spades Backyard: Card Game](https://spadesbackyard-site.vercel.app/): Classic Spades card game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.spadesbackyard)
+- [Farkle Inn: Zilch Dice Game](https://farkleinn-site.vercel.app/): Farkle dice game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.farkleinn)
+- [Planefold: Arrow Puzzle Escape](https://planefold-site.vercel.app/): Arrow escape puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.planefold)
+- [Starsetter: Star Battle Queens](https://starsetter-site.vercel.app/): Star Battle logic puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.starsetter)
+- [Porch Canasta: Hand and Foot](https://porchcanasta-site.vercel.app/): Hand and Foot canasta, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.porchcanasta)
+- [Kitty Mixer: Cat Water Sort](https://kittymixer-site.vercel.app/): Color mixing sort puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.kittymixer)
+- [Skat Lounge: Play Skat Offline](https://skatlounge-site.vercel.app/): Skat card game (German), free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.skatlounge)
+- [MotorKin: Car Maintenance Log](https://motorkin-site.vercel.app/): Car maintenance log, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.motorkin)
+
+## Questions and answers
+
+- Ist Doko Stube kostenlos? Ja. Doko Stube ist kostenlos. Es gibt optionale Einmalkäufe, keine Abos und keine Münzen zum Kaufen.
+- Funktioniert Doko Stube offline? Ja. Doko Stube läuft komplett offline, ohne Konto und ohne WLAN.
+- Gibt es Doko Stube für das iPhone? Doko Stube gibt es für Android-Handys und -Tablets bei Google Play.
+- Wer macht Doko Stube? Doko Stube kommt von Techbizzy, einem kleinen Studio für ruhige, faire Kartenspiele.
+
+## Optional
+
+- [Privacy policy](https://dokostube-site.vercel.app/privacy)
+- [Terms](https://dokostube-site.vercel.app/terms)
